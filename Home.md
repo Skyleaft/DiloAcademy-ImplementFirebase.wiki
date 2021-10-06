@@ -121,6 +121,10 @@ using Google Firebase Server
 
 ​	
 
+[google-services.json]: https://github.com/Skyleaft/DiloAcademy-ImplementFirebase/blob/setup-and-fire-analytics-(step-2)/Assets/google-services.json
+
+
+
 # 6	Reusable Codes
 
 Dokumentasikan seluruh reusable code dalam project
