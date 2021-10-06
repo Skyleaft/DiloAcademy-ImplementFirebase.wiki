@@ -103,42 +103,50 @@ Solusi yang dipilih dan alasannya
 
 ## 5.1	Server
 
-Item	Value	Note
-Host IP		
-Domain name		
-Username		
-Password		
+using Google Firebase Server
 
 ## 5.2	Database
 
-Item	Value	Note
-Host IP		
-Domain name		
-Server username		
-Sserver password		
-DB username		
-DB password		
+| Storage Type   | Firebase Storage                                             |
+| -------------- | ------------------------------------------------------------ |
+| Storage Bucket | dilo---increment-game.appspot.com                            |
+| project_id     | dilo---increment-game                                        |
+| project_number | 936638620639                                                 |
+| client_id      | 936638620639-sf1rvumq4pb4hu5jpsckbpksvl5g341s.apps.googleusercontent.com |
+| api_key        | AIzaSyDXtPSybMH8TLNST5IAX7sKWirSBkp2sFE                      |
+
+
 
 ## 5.3	Other
 
-Item	Value	Note
-Google store account		
-Apple developer id		
-Username		
-Password		
+​	
 
 # 6	Reusable Codes
 
-Dokumentasikan seluruh reusable code dalam project bila ada.
+Dokumentasikan seluruh reusable code dalam project
 
-## 6.1	Modul A
+## 6.1	Modul Abreviation Number
 
 ### 6.1.1	Description
 
-Modul ini digunakan untuk mengimplementasikan dsb
-Modul ini terdiri dari class bernama 
+Modul ini digunakan untuk mengimplementasikan format penomoran angka dalam satuan prefix.
+
+contoh:
+
+1000 = 1k
+
+100000=100k
+
+1000000=1M
 
 ### 6.1.2	How to Use
+
+format pemanggilan function:
+
+  `AbbreviateNumber(double number)`
+
+input parameter harus merupakan tipe data double
+output nya akan mengeluarkan format String dengan prefix
 
 
 # 7	Other Notes
