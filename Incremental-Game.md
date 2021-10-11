@@ -122,6 +122,8 @@ Dapatkan cloud storage-nya terlebih dahulu. Kemudian dapatkan datanya dalam bent
 
 ## 4.1	Class Diagram
 
+![Class Diagram](https://github.com/Skyleaft/DiloAcademy-ImplementFirebase/blob/setup-and-fire-analytics-(step-2)/Class%20diagram.jpg)
+
 ## 4.2	Activity Diagram
 
 ![Activity Diagram](https://github.com/Skyleaft/DiloAcademy-ImplementFirebase/blob/setup-and-fire-analytics-(step-2)/Activity%20Diagram.png)
