@@ -126,7 +126,7 @@ Dapatkan cloud storage-nya terlebih dahulu. Kemudian dapatkan datanya dalam bent
 
 ## 4.2	Activity Diagram
 
-![Activity Diagram](https://github.com/Skyleaft/DiloAcademy-ImplementFirebase/blob/setup-and-fire-analytics-(step-2)/Activity%20Diagram.png)
+![Activity Diagram](https://github.com/Skyleaft/DiloAcademy-ImplementFirebase/blob/setup-and-fire-analytics-(step-2)/activity%20tdd%20(1).jpg)
 
 # 5	Administrative Data
 
